@@ -8,3 +8,6 @@ This project is created for Apex Planet Internship.
 -GitHub
 Author:
 Bhuvana.K
+# MyPHPProject
+A basic PHP Project created as part of the Apex Planet Web Development Internship
+gi
