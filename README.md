@@ -1,114 +1,52 @@
-# MyPHPProject
-A basic PHP Project created as part of the Apex Planet Web Development Internship
 # PHP CRUD Blog Application
 
-A simple PHP and MySQL CRUD Blog Application developed as part of my internship at ApexPlanet Software Pvt. Ltd.
+A simple and secure **Blog Management System** developed using PHP and MySQL.  
+The application supports user authentication, role-based access, CRUD operations, search, and pagination.
 
-## Features
+## 🚀 Features
 
 - User Registration
-- User Login & Logout
-- Password Hashing
-- Password Verification
-- Create, Read, Update & Delete Posts (CRUD)
+- Secure User Login and Logout
+- Password Hashing using `password_hash()`
+- User and Admin Roles
+- Create Blog Posts
+- View Blog Posts
+- Edit Blog Posts
+- Delete Blog Posts
 - Search Posts
 - Pagination
-- Admin/User Roles
-- Role-Based Access Control
-- Prepared Statements
-- SQL Injection Protection
-- Server-side Validation
-- Responsive UI using Bootstrap 5
+- Session-based Authentication
+- Role-based Access Control
+- MySQL Database Integration
+- Bootstrap-based User Interface
 
-## Technologies Used
+## 🛠️ Technologies Used
 
-- PHP
-- MySQL
-- HTML5
-- CSS3
-- Bootstrap 5
-- XAMPP
-- Git & GitHub
+- **Frontend:** HTML, CSS, Bootstrap
+- **Backend:** PHP
+- **Database:** MySQL
+- **Server:** XAMPP
+- **Editor:** Visual Studio Code
+- **Version Control:** Git & GitHub
 
-## Project Structure
+## 📂 Project Structure
 
 ```text
-blog/
+PHP-CRUD-Blog/
 │
 ├── images/
+│   ├── add_post.png
+│   ├── delete_post.png
+│   ├── edit_post.png
 │   ├── login.png
-│   ├── register.png
-│   ├── dashboard.png
-│   ├── edit.png
-│   ├── search.png
-│   └── github.png
+│   └── programs_vs_code.png
 │
 ├── add_post.php
 ├── dashboard.php
 ├── db.php
-├── delete_post.php
 ├── edit_post.php
 ├── login.php
 ├── logout.php
 ├── register.php
 ├── update_post.php
 └── README.md
-```
-
-## Installation
-
-1. Clone the repository.
-
-```bash
-git clone https://github.com/BhuvanaBuilds/PHP-CRUD-Blog.git
-```
-
-2. Copy the project into the XAMPP `htdocs` folder.
-
-3. Start Apache and MySQL from XAMPP.
-
-4. Create a MySQL database named:
-
-```text
-blog
-```
-
-5. Configure the database connection in `db.php`.
-
-6. Open the application:
-
-```text
-http://localhost/blog/
-```
-
-## Screenshots
-
-### Login Page
-
-![Login Page](images/login.png)
-
-### Registration Page
-
-![Registration Page](images/register.png)
-
-### Dashboard
-
-![Dashboard](images/dashboard.png)
-
-### Edit Post
-
-![Edit Post](images/edit.png)
-
-### Search and Pagination
-
-![Search and Pagination](images/search.png)
-
-### GitHub Repository
-
-![GitHub Repository](images/github.png)
-
-## Author
-
-**Bhuvana**
-
-GitHub: https://github.com/BhuvanaBuilds
